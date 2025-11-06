@@ -4,7 +4,30 @@ A new Flutter project.
 
 ## Getting Started
 
-This project is a starting point for a Flutter application.
+### Features
+
+| Screen                              | Description                                                                                                                                                                   |
+| :---------------------------------- | :---------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| **1️⃣ Home Screen (Search Flight)** | Dropdowns for “From”, “To”, date picker, passenger & class fields. Search button navigates to SearchFlightsPage. “Special Offers” section below with horizontal scroll cards. |
+| **2️⃣ Search Flights Screen**       | Shows mock flight list (using `FlightModel`). Each flight card has airline, price, time, airports. Tap → `FlightDetailsPage`.                                                 |
+| **3️⃣ Flight Details Screen**       | Detailed info: baggage, refund, insurance. Continue → Booking Page.                                                                                                           |
+| **4️⃣ Booking Screen**              | Passenger form (name, email, phone, passport). Continue → Payment Confirmation Page.                                                                                          |
+| **5️⃣ Payment Screen**              | Flight summary, fare breakdown, choose payment method, Pay Now → E-Ticket.                                                                                                    |
+| **6️⃣ E-Ticket Screen**             | Shows booking ID, seat, flight info, and mock barcode image + share button.                                                                                                   |
+
+
+### Design Style
+
+  Solid blue app bars
+  White rounded containers
+  Consistent card shadows and rounded corners
+  Smooth page transitions (Fade + Slide)
+  Dark mode supported (ThemeMode.system)
+
+### Technical Notes
+
+
+
 
 A few resources to get you started if this is your first Flutter project:
 
