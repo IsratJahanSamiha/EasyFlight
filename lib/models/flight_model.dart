@@ -11,6 +11,7 @@ class Flight {
   final String duration;
   final String baggage;
   final String refundPolicy;
+  final String date;
 
   Flight({
     required this.id,
@@ -23,6 +24,7 @@ class Flight {
     required this.duration,
     required this.baggage,
     required this.refundPolicy,
+    required this.date,
   });
 }
 
@@ -35,6 +37,7 @@ final List<Flight> mockFlights = [
     to: 'Riyadh (RUH)',
     departureTime: '08:30 AM',
     arrivalTime: '12:10 PM',
+    date: '10 Nov 2025',
     price: '\$350',
     duration: '5h 40m',
     baggage: '7kg Cabin + 20kg Check-in',
@@ -47,6 +50,7 @@ final List<Flight> mockFlights = [
     to: 'Jeddah (JED)',
     departureTime: '10:00 AM',
     arrivalTime: '01:45 PM',
+    date: '12 Nov 2025',
     price: '\$420',
     duration: '5h 45m',
     baggage: '7kg Cabin + 23kg Check-in',
@@ -59,6 +63,7 @@ final List<Flight> mockFlights = [
     to: 'Dubai (DXB)',
     departureTime: '09:15 AM',
     arrivalTime: '11:50 AM',
+    date: '11 Nov 2025',
     price: '\$300',
     duration: '4h 35m',
     baggage: '10kg Cabin + 25kg Check-in',
